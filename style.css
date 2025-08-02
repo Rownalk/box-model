@@ -1,0 +1,21 @@
+
+    .box {
+      width: 200px;
+      height: 100px;
+      padding: 20px;
+      border: 5px solid #333;
+      margin: 30px;
+      background-color: lightblue;
+      box-sizing: content-box; /* default */
+    }
+
+    .box-border-box {
+      width: 200px;
+      height: 100px;
+      padding: 20px;
+      border: 5px solid #333;
+      margin: 30px;
+      background-color: lightgreen;
+      box-sizing: border-box;
+    }
+  
